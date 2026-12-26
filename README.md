@@ -16,6 +16,5 @@ A static Todo Application developed using HTML and CSS.
 - HTML5
 - CSS3
 - Visual Studio Code
-
 ## Author
-Student Name: Your Taha Shabbir
+Student Name: Taha Shabbir
